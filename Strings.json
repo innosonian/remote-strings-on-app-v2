@@ -266,9 +266,9 @@
     "help.file.brayden_metrics": "Brayden Metrics",
     "help.file.firmware_update_reference": "Firmware Update - Quick Reference Sheet",
 
-    "tts.blow_more": "Blow more",
-    "tts.blow_less": "Blow less",
-    "tts.blow_softer": "Blow softer",
+    "tts.blow_more": "Breathe more",
+    "tts.blow_less": "Breathe less",
+    "tts.blow_softer": "Breathe softer",
     "tts.vent_wait_longer": "Breathe slower",
     "tts.vent_wait_less": "Breathe faster",
 
