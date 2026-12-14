@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Seda kursust ei saa veel avaldada.",
   "The certificate assessment is missing from this course.": "Sellel kursusel puudub tunnistuse hindamine.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Krediidi seaded on puudulikud. Määra nii kursuse kestus kui ka krediit kuus.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Krediidi seaded on uuendatud.\nKontrolli vajalikku krediiti ja avalda uuesti.",
+  "Course Duration is not set.": "Kursuse kestus on määramata.",
   "Once you start the course, you cannot cancel it.": "Pärast kursuse alustamist ei saa seda tühistada.",
   "You can retake the course for {N} months from the start date.": "Saate kursust uuesti läbida {N} kuu jooksul alates alguskuupäevast.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Teie tunnistus kehtib {N} kuud alates kursuse lõpetamise kuupäevast.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Teie seanss on aegunud, seega ei saa seda tulemust selles seansis saata. Kui sulgete selle kuva, tulemus kustutatakse.",
   "popup.course_draft.base_changed": "Seda kursust on pärast sinu viimaseid muudatusi uuendatud.\nSinu muudatustest loobutakse ja avatakse praegune versioon.\nKas soovid jätkata?",
   "popup.course_draft.base_changed_caption": "Kui tühistad, jäävad sinu muudatused alles ja kursus avatakse ainult vaatamiseks.",
-  "course.draft.preview_unavailable": "Salvestatud. Eelvaade pole selles seadmes veel saadaval."
+  "course.draft.preview_unavailable": "Salvestatud. Eelvaade pole selles seadmes veel saadaval.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Seda hindamist kasutatakse tunnistuste väljastamiseks.\nKui kustutate selle, ei väljastata kursuse eest enam tunnistusi enne, kui valite mõne muu hindamise.\nKas soovite jätkata?",
+  "A title is required.": "Pealkiri on kohustuslik.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Sa ei saa sisse logida, sest sulle pole määratud ühtegi kursust.\nAbi saamiseks võta ühendust halduriga.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Sa ei saa sisse logida, sest sinu juurdepääs kursusele on aegunud.\nAbi saamiseks võta ühendust halduriga.",
+  "Your session has expired.\nPlease log in again to continue.": "Sinu seanss on aegunud.\nJätkamiseks logi uuesti sisse.",
+  "Are you sure you want to log out?": "Kas soovid kindlasti välja logida?"
 }

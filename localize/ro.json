@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Acest curs nu poate fi publicat încă.",
   "The certificate assessment is missing from this course.": "Evaluarea pentru certificat lipsește din acest curs.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Setările creditelor sunt incomplete. Setați atât durata cursului, cât și creditele pe lună.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Setările creditelor au fost actualizate.\nVerificați creditele necesare și publicați din nou.",
+  "Course Duration is not set.": "Durata cursului nu este setată.",
   "Once you start the course, you cannot cancel it.": "După ce începeți cursul, nu îl mai puteți anula.",
   "You can retake the course for {N} months from the start date.": "Puteți relua cursul timp de {N} luni de la data începerii.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Certificatul dumneavoastră va fi valabil timp de {N} luni de la data finalizării cursului.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Sesiunea a expirat, așa că acest rezultat nu poate fi trimis din această sesiune. Dacă închideți acest ecran, rezultatul va fi șters.",
   "popup.course_draft.base_changed": "Acest curs a fost actualizat după ultimele dvs. modificări.\nModificările dvs. vor fi eliminate și se va deschide versiunea curentă.\nDoriți să continuați?",
   "popup.course_draft.base_changed_caption": "Dacă anulați, modificările dvs. se păstrează, iar cursul se deschide doar pentru vizualizare.",
-  "course.draft.preview_unavailable": "Salvat. Previzualizarea nu este încă disponibilă pe acest dispozitiv."
+  "course.draft.preview_unavailable": "Salvat. Previzualizarea nu este încă disponibilă pe acest dispozitiv.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Această evaluare este folosită pentru certificare.\nDacă o ștergeți, nu se vor mai emite certificate pentru curs până când nu selectați altă evaluare.\nDoriți să continuați?",
+  "A title is required.": "Titlul este obligatoriu.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Nu vă puteți autentifica deoarece nu v-a fost atribuit niciun curs.\nContactați responsabilul pentru asistență.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Nu vă puteți autentifica deoarece accesul la curs a expirat.\nContactați responsabilul pentru asistență.",
+  "Your session has expired.\nPlease log in again to continue.": "Sesiunea a expirat.\nAutentificați-vă din nou pentru a continua.",
+  "Are you sure you want to log out?": "Sigur doriți să vă deconectați?"
 }

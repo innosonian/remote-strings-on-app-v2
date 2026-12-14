@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Den här kursen kan inte publiceras ännu.",
   "The certificate assessment is missing from this course.": "Intygsbedömningen saknas i den här kursen.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Kreditinställningarna är ofullständiga. Ange både kurslängd och krediter per månad.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Kreditinställningarna har uppdaterats.\nKontrollera krediterna som krävs och publicera igen.",
+  "Course Duration is not set.": "Kurslängden är inte angiven.",
   "Once you start the course, you cannot cancel it.": "När du har påbörjat kursen kan du inte avboka den.",
   "You can retake the course for {N} months from the start date.": "Du kan gå kursen igen i {N} månader från startdatumet.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Ditt intyg kommer att vara giltigt i {N} månader från den dag du slutför kursen.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Din session har gått ut, så det här resultatet kan inte skickas från den här sessionen. Om du stänger den här skärmen raderas resultatet.",
   "popup.course_draft.base_changed": "Den här kursen har uppdaterats efter dina senaste ändringar.\nDina ändringar kasseras och den aktuella versionen öppnas.\nVill du fortsätta?",
   "popup.course_draft.base_changed_caption": "Om du avbryter behålls dina ändringar och kursen öppnas skrivskyddad.",
-  "course.draft.preview_unavailable": "Sparat. Förhandsvisning är ännu inte tillgänglig på den här enheten."
+  "course.draft.preview_unavailable": "Sparat. Förhandsvisning är ännu inte tillgänglig på den här enheten.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Den här bedömningen används för certifiering.\nOm du tar bort den utfärdas inga fler intyg för kursen förrän du väljer en annan bedömning.\nVill du fortsätta?",
+  "A title is required.": "En titel krävs.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Du kan inte logga in eftersom du inte har tilldelats några kurser.\nKontakta din ansvariga för hjälp.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Du kan inte logga in eftersom din åtkomst till kursen har gått ut.\nKontakta din ansvariga för hjälp.",
+  "Your session has expired.\nPlease log in again to continue.": "Din session har gått ut.\nLogga in igen för att fortsätta.",
+  "Are you sure you want to log out?": "Är du säker på att du vill logga ut?"
 }

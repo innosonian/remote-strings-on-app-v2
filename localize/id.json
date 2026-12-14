@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Kursus ini belum dapat dipublikasikan.",
   "The certificate assessment is missing from this course.": "Penilaian sertifikat tidak ada dalam kursus ini.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Pengaturan kredit belum lengkap. Atur durasi kursus dan kredit per bulan.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Pengaturan kredit telah diperbarui.\nPeriksa Kredit yang Diperlukan, lalu publikasikan lagi.",
+  "Course Duration is not set.": "Durasi Kursus belum diatur.",
   "Once you start the course, you cannot cancel it.": "Setelah memulai kursus, Anda tidak dapat membatalkannya.",
   "You can retake the course for {N} months from the start date.": "Anda dapat mengulang kursus selama {N} bulan sejak tanggal mulai.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Sertifikat Anda akan berlaku selama {N} bulan sejak tanggal penyelesaian kursus.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Sesi Anda telah berakhir, sehingga hasil ini tidak dapat dikirim dari sesi ini. Jika Anda menutup layar ini, hasil akan dihapus.",
   "popup.course_draft.base_changed": "Kursus ini diperbarui setelah perubahan terakhir Anda.\nPerubahan Anda akan dibuang dan versi saat ini akan dibuka.\nApakah Anda ingin melanjutkan?",
   "popup.course_draft.base_changed_caption": "Jika Anda membatalkan, perubahan Anda tetap disimpan dan kursus dibuka hanya untuk dilihat.",
-  "course.draft.preview_unavailable": "Tersimpan. Pratinjau belum tersedia di perangkat ini."
+  "course.draft.preview_unavailable": "Tersimpan. Pratinjau belum tersedia di perangkat ini.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Penilaian ini digunakan untuk sertifikasi.\nJika Anda menghapusnya, kursus ini tidak akan menerbitkan sertifikat lagi hingga Anda memilih penilaian lain.\nApakah Anda ingin melanjutkan?",
+  "A title is required.": "Judul wajib diisi.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Anda tidak dapat masuk karena belum ada kursus yang ditugaskan kepada Anda.\nSilakan hubungi manajer Anda untuk bantuan.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Anda tidak dapat masuk karena akses Anda ke kursus telah berakhir.\nSilakan hubungi manajer Anda untuk bantuan.",
+  "Your session has expired.\nPlease log in again to continue.": "Sesi Anda telah berakhir.\nSilakan masuk kembali untuk melanjutkan.",
+  "Are you sure you want to log out?": "Apakah Anda yakin ingin keluar?"
 }

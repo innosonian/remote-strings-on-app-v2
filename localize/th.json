@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "ยังไม่สามารถเผยแพร่หลักสูตรนี้ได้",
   "The certificate assessment is missing from this course.": "หลักสูตรนี้ไม่มีการประเมินสำหรับใบรับรอง",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "การตั้งค่าเครดิตไม่สมบูรณ์ โปรดตั้งค่าทั้งระยะเวลาหลักสูตรและเครดิตต่อเดือน",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "อัปเดตการตั้งค่าเครดิตแล้ว\nโปรดตรวจสอบเครดิตที่ต้องใช้แล้วเผยแพร่อีกครั้ง",
+  "Course Duration is not set.": "ยังไม่ได้ตั้งค่าระยะเวลาหลักสูตร",
   "Once you start the course, you cannot cancel it.": "เมื่อเริ่มหลักสูตรแล้ว คุณจะไม่สามารถยกเลิกได้",
   "You can retake the course for {N} months from the start date.": "คุณสามารถเรียนหลักสูตรซ้ำได้เป็นเวลา {N} เดือนนับจากวันที่เริ่มเรียน",
   "Your certificate will be vaild for {N} months from the courese completion date.": "ใบรับรองของคุณจะมีอายุ {N} เดือนนับจากวันที่เรียนจบหลักสูตร",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "เซสชันของคุณหมดอายุแล้ว จึงไม่สามารถส่งผลลัพธ์นี้จากเซสชันนี้ได้ หากคุณปิดหน้าจอนี้ ผลลัพธ์จะถูกลบ",
   "popup.course_draft.base_changed": "หลักสูตรนี้ได้รับการอัปเดตหลังจากการแก้ไขครั้งล่าสุดของคุณ\nการแก้ไขของคุณจะถูกละทิ้งและเวอร์ชันปัจจุบันจะเปิดขึ้น\nต้องการดำเนินการต่อหรือไม่",
   "popup.course_draft.base_changed_caption": "หากยกเลิก การแก้ไขของคุณจะยังคงอยู่ และหลักสูตรจะเปิดในโหมดดูอย่างเดียว",
-  "course.draft.preview_unavailable": "บันทึกแล้ว ยังไม่สามารถแสดงตัวอย่างบนอุปกรณ์นี้ได้"
+  "course.draft.preview_unavailable": "บันทึกแล้ว ยังไม่สามารถแสดงตัวอย่างบนอุปกรณ์นี้ได้",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "การประเมินนี้ใช้สำหรับออกใบรับรอง\nหากลบการประเมินนี้ หลักสูตรจะไม่ออกใบรับรองอีกจนกว่าคุณจะเลือกการประเมินอื่น\nคุณต้องการดำเนินการต่อหรือไม่",
+  "A title is required.": "ต้องระบุชื่อ",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "คุณเข้าสู่ระบบไม่ได้เนื่องจากยังไม่ได้รับมอบหมายหลักสูตรใดเลย\nกรุณาติดต่อผู้จัดการเพื่อขอความช่วยเหลือ",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "คุณเข้าสู่ระบบไม่ได้เนื่องจากสิทธิ์เข้าถึงหลักสูตรของคุณหมดอายุแล้ว\nกรุณาติดต่อผู้จัดการเพื่อขอความช่วยเหลือ",
+  "Your session has expired.\nPlease log in again to continue.": "เซสชันของคุณหมดอายุแล้ว\nกรุณาเข้าสู่ระบบอีกครั้งเพื่อดำเนินการต่อ",
+  "Are you sure you want to log out?": "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ"
 }

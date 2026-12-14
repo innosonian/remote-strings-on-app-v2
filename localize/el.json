@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Αυτό το μάθημα δεν μπορεί να δημοσιευτεί ακόμη.",
   "The certificate assessment is missing from this course.": "Λείπει η αξιολόγηση πιστοποιητικού από αυτό το μάθημα.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Οι ρυθμίσεις μονάδων είναι ελλιπείς. Ορίστε τη διάρκεια του μαθήματος και τις μονάδες ανά μήνα.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Οι ρυθμίσεις μονάδων ενημερώθηκαν.\nΕλέγξτε τις απαιτούμενες μονάδες και δημοσιεύστε ξανά.",
+  "Course Duration is not set.": "Η διάρκεια του μαθήματος δεν έχει οριστεί.",
   "Once you start the course, you cannot cancel it.": "Αφού ξεκινήσετε το μάθημα, δεν μπορείτε να το ακυρώσετε.",
   "You can retake the course for {N} months from the start date.": "Μπορείτε να επαναλάβετε το μάθημα για {N} μήνες από την ημερομηνία έναρξης.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Το πιστοποιητικό σας θα ισχύει για {N} μήνες από την ημερομηνία ολοκλήρωσης του μαθήματος.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Η συνεδρία σας έληξε, επομένως αυτό το αποτέλεσμα δεν μπορεί να σταλεί από αυτήν τη συνεδρία. Αν κλείσετε αυτήν την οθόνη, το αποτέλεσμα θα διαγραφεί.",
   "popup.course_draft.base_changed": "Αυτό το μάθημα ενημερώθηκε μετά τις τελευταίες αλλαγές σας.\nΟι αλλαγές σας θα απορριφθούν και θα ανοίξει η τρέχουσα έκδοση.\nΘέλετε να συνεχίσετε;",
   "popup.course_draft.base_changed_caption": "Αν ακυρώσετε, οι αλλαγές σας διατηρούνται και το μάθημα ανοίγει μόνο για προβολή.",
-  "course.draft.preview_unavailable": "Αποθηκεύτηκε. Η προεπισκόπηση δεν είναι ακόμη διαθέσιμη σε αυτήν τη συσκευή."
+  "course.draft.preview_unavailable": "Αποθηκεύτηκε. Η προεπισκόπηση δεν είναι ακόμη διαθέσιμη σε αυτήν τη συσκευή.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Αυτή η αξιολόγηση χρησιμοποιείται για την πιστοποίηση.\nΑν τη διαγράψετε, δεν θα εκδίδονται πλέον πιστοποιητικά για το μάθημα μέχρι να επιλέξετε άλλη αξιολόγηση.\nΘέλετε να συνεχίσετε;",
+  "A title is required.": "Απαιτείται τίτλος.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Δεν μπορείτε να συνδεθείτε επειδή δεν σας έχουν ανατεθεί μαθήματα.\nΕπικοινωνήστε με τον διαχειριστή σας για βοήθεια.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Δεν μπορείτε να συνδεθείτε επειδή η πρόσβασή σας στο μάθημα έχει λήξει.\nΕπικοινωνήστε με τον διαχειριστή σας για βοήθεια.",
+  "Your session has expired.\nPlease log in again to continue.": "Η συνεδρία σας έληξε.\nΣυνδεθείτε ξανά για να συνεχίσετε.",
+  "Are you sure you want to log out?": "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε;"
 }

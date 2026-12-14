@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "This course can’t be published yet.",
   "The certificate assessment is missing from this course.": "The certificate assessment is missing from this course.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Credit settings are incomplete. Set both the course duration and credits per month.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Credit settings have been updated.\nPlease check the Required Credit and publish again.",
+  "Course Duration is not set.": "Course Duration is not set.",
   "Once you start the course, you cannot cancel it.": "Once you start the course, you cannot cancel it.",
   "You can retake the course for {N} months from the start date.": "You can retake the course for {N} months from the start date.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Your certificate will be vaild for {N} months from the courese completion date.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Your session has expired, so this result can’t be sent from this session. If you close this screen, the result will be deleted.",
   "popup.course_draft.base_changed": "This course was updated after your last changes.\nYour changes will be discarded and the current version will open.\nDo you want to continue?",
   "popup.course_draft.base_changed_caption": "If you cancel, your changes are kept and the course opens as view-only.",
-  "course.draft.preview_unavailable": "Saved. Preview isn’t available on this device yet."
+  "course.draft.preview_unavailable": "Saved. Preview isn’t available on this device yet.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?",
+  "A title is required.": "A title is required.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.",
+  "Your session has expired.\nPlease log in again to continue.": "Your session has expired.\nPlease log in again to continue.",
+  "Are you sure you want to log out?": "Are you sure you want to log out?"
 }

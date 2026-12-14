@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Tätä kurssia ei voi vielä julkaista.",
   "The certificate assessment is missing from this course.": "Tästä kurssista puuttuu todistuksen arviointi.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Krediittiasetukset ovat puutteelliset. Aseta sekä kurssin kesto että krediitit kuukaudessa.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Krediittiasetukset on päivitetty.\nTarkista vaaditut krediitit ja julkaise uudelleen.",
+  "Course Duration is not set.": "Kurssin kestoa ei ole asetettu.",
   "Once you start the course, you cannot cancel it.": "Kun olet aloittanut kurssin, et voi peruuttaa sitä.",
   "You can retake the course for {N} months from the start date.": "Voit suorittaa kurssin uudelleen {N} kuukauden ajan aloituspäivästä.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Todistuksesi on voimassa {N} kuukautta kurssin suorituspäivästä.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Istuntosi on vanhentunut, joten tätä tulosta ei voi lähettää tässä istunnossa. Jos suljet tämän näkymän, tulos poistetaan.",
   "popup.course_draft.base_changed": "Tätä kurssia on päivitetty viimeisimpien muutostesi jälkeen.\nMuutoksesi hylätään ja nykyinen versio avataan.\nHaluatko jatkaa?",
   "popup.course_draft.base_changed_caption": "Jos peruutat, muutoksesi säilyvät ja kurssi avautuu vain luku -tilassa.",
-  "course.draft.preview_unavailable": "Tallennettu. Esikatselu ei ole vielä käytettävissä tällä laitteella."
+  "course.draft.preview_unavailable": "Tallennettu. Esikatselu ei ole vielä käytettävissä tällä laitteella.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Tätä arviointia käytetään todistusten myöntämiseen.\nJos poistat sen, kurssista ei enää myönnetä todistuksia ennen kuin valitset toisen arvioinnin.\nHaluatko jatkaa?",
+  "A title is required.": "Otsikko on pakollinen.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Et voi kirjautua sisään, koska sinulle ei ole osoitettu kursseja.\nPyydä apua ylläpitäjältäsi.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Et voi kirjautua sisään, koska kurssin käyttöoikeutesi on päättynyt.\nPyydä apua ylläpitäjältäsi.",
+  "Your session has expired.\nPlease log in again to continue.": "Istuntosi on vanhentunut.\nJatka kirjautumalla uudelleen sisään.",
+  "Are you sure you want to log out?": "Haluatko varmasti kirjautua ulos?"
 }

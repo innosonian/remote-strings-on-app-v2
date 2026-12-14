@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Khóa học này chưa thể xuất bản.",
   "The certificate assessment is missing from this course.": "Khóa học này thiếu đánh giá cấp chứng chỉ.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Cài đặt tín chỉ chưa hoàn chỉnh. Hãy đặt cả thời hạn khóa học và số tín chỉ mỗi tháng.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Cài đặt tín chỉ đã được cập nhật.\nVui lòng kiểm tra Tín chỉ cần thiết rồi xuất bản lại.",
+  "Course Duration is not set.": "Thời hạn khóa học chưa được đặt.",
   "Once you start the course, you cannot cancel it.": "Sau khi bắt đầu khóa học, bạn không thể hủy.",
   "You can retake the course for {N} months from the start date.": "Bạn có thể học lại khóa học trong {N} tháng kể từ ngày bắt đầu.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Chứng chỉ của bạn sẽ có hiệu lực trong {N} tháng kể từ ngày hoàn thành khóa học.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Phiên của bạn đã hết hạn nên không thể gửi kết quả này từ phiên này. Nếu bạn đóng màn hình này, kết quả sẽ bị xóa.",
   "popup.course_draft.base_changed": "Khóa học này đã được cập nhật sau lần thay đổi gần nhất của bạn.\nCác thay đổi của bạn sẽ bị hủy và phiên bản hiện tại sẽ mở ra.\nBạn có muốn tiếp tục không?",
   "popup.course_draft.base_changed_caption": "Nếu hủy, các thay đổi của bạn vẫn được giữ lại và khóa học sẽ mở ở chế độ chỉ xem.",
-  "course.draft.preview_unavailable": "Đã lưu. Bản xem trước chưa khả dụng trên thiết bị này."
+  "course.draft.preview_unavailable": "Đã lưu. Bản xem trước chưa khả dụng trên thiết bị này.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Bài đánh giá này được dùng để cấp chứng chỉ.\nNếu bạn xóa bài này, khóa học sẽ ngừng cấp chứng chỉ cho đến khi bạn chọn một bài đánh giá khác.\nBạn có muốn tiếp tục không?",
+  "A title is required.": "Vui lòng nhập tiêu đề.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Bạn không thể đăng nhập vì chưa được giao khóa học nào.\nVui lòng liên hệ người quản lý để được hỗ trợ.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Bạn không thể đăng nhập vì quyền truy cập khóa học của bạn đã hết hạn.\nVui lòng liên hệ người quản lý để được hỗ trợ.",
+  "Your session has expired.\nPlease log in again to continue.": "Phiên đăng nhập của bạn đã hết hạn.\nVui lòng đăng nhập lại để tiếp tục.",
+  "Are you sure you want to log out?": "Bạn có chắc muốn đăng xuất không?"
 }

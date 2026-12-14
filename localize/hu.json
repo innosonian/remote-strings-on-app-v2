@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Ez a tanfolyam még nem tehető közzé.",
   "The certificate assessment is missing from this course.": "Ebből a tanfolyamból hiányzik az igazoláshoz tartozó értékelés.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "A kreditbeállítások hiányosak. Adja meg a tanfolyam időtartamát és a havi kreditet is.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "A kreditbeállítások frissültek.\nEllenőrizze a szükséges kreditet, majd tegye közzé újra.",
+  "Course Duration is not set.": "A tanfolyam időtartama nincs megadva.",
   "Once you start the course, you cannot cancel it.": "A tanfolyam megkezdése után nem mondhatja le.",
   "You can retake the course for {N} months from the start date.": "A tanfolyamot a kezdés dátumától számított {N} hónapon belül újra elvégezheti.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Az igazolása a tanfolyam befejezésének dátumától számított {N} hónapig lesz érvényes.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "A munkamenet lejárt, ezért ez az eredmény nem küldhető el ebből a munkamenetből. Ha bezárja ezt a képernyőt, az eredmény törlődik.",
   "popup.course_draft.base_changed": "A tanfolyamot az utolsó módosításai után frissítették.\nA módosításai elvesznek, és megnyílik az aktuális verzió.\nFolytatja?",
   "popup.course_draft.base_changed_caption": "Ha megszakítja, a módosításai megmaradnak, és a tanfolyam csak megtekintésre nyílik meg.",
-  "course.draft.preview_unavailable": "Mentve. Az előnézet ezen az eszközön még nem érhető el."
+  "course.draft.preview_unavailable": "Mentve. Az előnézet ezen az eszközön még nem érhető el.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Ez az értékelés a tanúsítványok kiállításához szükséges.\nHa törli, a kurzushoz nem állítunk ki több tanúsítványt, amíg nem választ másik értékelést.\nFolytatja?",
+  "A title is required.": "A cím megadása kötelező.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Nem tud bejelentkezni, mert nincs Önhöz rendelve egyetlen tanfolyam sem.\nKérjen segítséget az adminisztrátortól.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Nem tud bejelentkezni, mert lejárt a hozzáférése a tanfolyamhoz.\nKérjen segítséget az adminisztrátortól.",
+  "Your session has expired.\nPlease log in again to continue.": "A munkamenete lejárt.\nA folytatáshoz jelentkezzen be újra.",
+  "Are you sure you want to log out?": "Biztosan ki szeretne jelentkezni?"
 }

@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Este curso ainda não pode ser publicado.",
   "The certificate assessment is missing from this course.": "Falta a avaliação do certificado neste curso.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "As definições de créditos estão incompletas. Defina a duração do curso e os créditos por mês.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "As definições de créditos foram atualizadas.\nVerifique os créditos necessários e publique novamente.",
+  "Course Duration is not set.": "A duração do curso não está definida.",
   "Once you start the course, you cannot cancel it.": "Após iniciar o curso, não poderá cancelá-lo.",
   "You can retake the course for {N} months from the start date.": "Pode repetir o curso durante {N} meses a partir da data de início.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "O seu certificado será válido durante {N} meses a partir da data de conclusão do curso.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "A sua sessão expirou, por isso este resultado não pode ser enviado a partir desta sessão. Se fechar este ecrã, o resultado será eliminado.",
   "popup.course_draft.base_changed": "Este curso foi atualizado depois das suas últimas alterações.\nAs suas alterações serão descartadas e será aberta a versão atual.\nPretende continuar?",
   "popup.course_draft.base_changed_caption": "Se cancelar, as suas alterações são mantidas e o curso abre apenas para visualização.",
-  "course.draft.preview_unavailable": "Guardado. A pré-visualização ainda não está disponível neste dispositivo."
+  "course.draft.preview_unavailable": "Guardado. A pré-visualização ainda não está disponível neste dispositivo.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Esta avaliação é usada para a certificação.\nSe você a excluir, o curso deixará de emitir certificados até que você selecione outra avaliação.\nDeseja continuar?",
+  "A title is required.": "O título é obrigatório.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Não pode iniciar sessão porque não lhe foi atribuído nenhum curso.\nContacte o seu responsável para obter ajuda.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Não pode iniciar sessão porque o seu acesso ao curso expirou.\nContacte o seu responsável para obter ajuda.",
+  "Your session has expired.\nPlease log in again to continue.": "A sua sessão expirou.\nInicie sessão novamente para continuar.",
+  "Are you sure you want to log out?": "Tem a certeza de que pretende terminar sessão?"
 }

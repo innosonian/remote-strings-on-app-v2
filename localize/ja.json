@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "このコースはまだ公開できません。",
   "The certificate assessment is missing from this course.": "このコースには証明書用のテストがありません。",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "クレジット設定が未完了です。コース期間と月あたりのクレジットの両方を設定してください。",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "クレジット設定が更新されました。\n必要クレジットを確認して、もう一度公開してください。",
+  "Course Duration is not set.": "コース期間が設定されていません。",
   "Once you start the course, you cannot cancel it.": "コースを開始すると、キャンセルできません。",
   "You can retake the course for {N} months from the start date.": "開始日から{N}か月間、コースを再受講できます。",
   "Your certificate will be vaild for {N} months from the courese completion date.": "証明書はコース修了日から{N}か月間有効です。",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "セッションの有効期限が切れたため、このセッションでは結果を送信できません。この画面を閉じると結果は削除されます。",
   "popup.course_draft.base_changed": "最後の編集の後にこのコースが更新されました。\n編集内容は破棄され、現在のバージョンが開きます。\n続行しますか？",
   "popup.course_draft.base_changed_caption": "キャンセルすると編集内容は保持され、コースは閲覧専用で開きます。",
-  "course.draft.preview_unavailable": "保存済みです。このデバイスではまだプレビューを表示できません。"
+  "course.draft.preview_unavailable": "保存済みです。このデバイスではまだプレビューを表示できません。",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "このテストは認定に使用されています。\n削除すると、別のテストを選択するまで、このコースの証明書は発行されなくなります。\n続行しますか？",
+  "A title is required.": "タイトルは必須です。",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "コースが割り当てられていないため、ログインできません。\n管理者にお問い合わせください。",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "コースの受講期限が切れているため、ログインできません。\n管理者にお問い合わせください。",
+  "Your session has expired.\nPlease log in again to continue.": "セッションの有効期限が切れました。\n続けるには、もう一度ログインしてください。",
+  "Are you sure you want to log out?": "本当にログアウトしますか？"
 }

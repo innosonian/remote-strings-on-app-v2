@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Kursus ini belum boleh diterbitkan.",
   "The certificate assessment is missing from this course.": "Penilaian sijil tiada dalam kursus ini.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Tetapan kredit tidak lengkap. Tetapkan kedua-dua tempoh kursus dan kredit sebulan.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Tetapan kredit telah dikemas kini.\nSila semak Kredit Diperlukan dan terbitkan semula.",
+  "Course Duration is not set.": "Tempoh Kursus belum ditetapkan.",
   "Once you start the course, you cannot cancel it.": "Selepas memulakan kursus, anda tidak boleh membatalkannya.",
   "You can retake the course for {N} months from the start date.": "Anda boleh mengulang kursus selama {N} bulan dari tarikh mula.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Sijil anda akan sah selama {N} bulan dari tarikh tamat kursus.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Sesi anda telah tamat tempoh, jadi keputusan ini tidak boleh dihantar daripada sesi ini. Jika anda menutup skrin ini, keputusan akan dipadamkan.",
   "popup.course_draft.base_changed": "Kursus ini telah dikemas kini selepas perubahan terakhir anda.\nPerubahan anda akan dibuang dan versi semasa akan dibuka.\nAdakah anda mahu meneruskan?",
   "popup.course_draft.base_changed_caption": "Jika anda membatalkan, perubahan anda dikekalkan dan kursus dibuka untuk dilihat sahaja.",
-  "course.draft.preview_unavailable": "Disimpan. Pratonton belum tersedia pada peranti ini."
+  "course.draft.preview_unavailable": "Disimpan. Pratonton belum tersedia pada peranti ini.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Penilaian ini digunakan untuk pensijilan.\nJika anda memadamkannya, kursus ini tidak akan mengeluarkan sijil lagi sehingga anda memilih penilaian lain.\nAdakah anda mahu meneruskan?",
+  "A title is required.": "Tajuk diperlukan.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Anda tidak boleh log masuk kerana tiada kursus diberikan kepada anda.\nSila hubungi pengurus anda untuk bantuan.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Anda tidak boleh log masuk kerana akses anda kepada kursus telah tamat tempoh.\nSila hubungi pengurus anda untuk bantuan.",
+  "Your session has expired.\nPlease log in again to continue.": "Sesi anda telah tamat tempoh.\nSila log masuk semula untuk meneruskan.",
+  "Are you sure you want to log out?": "Adakah anda pasti mahu log keluar?"
 }

@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Dan il-kors għadu ma jistax jiġi ppubblikat.",
   "The certificate assessment is missing from this course.": "F’dan il-kors hija nieqsa l-valutazzjoni taċ-ċertifikat.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Is-settings tal-krediti mhumiex kompluti. Issettja kemm it-tul tal-kors kif ukoll il-krediti fix-xahar.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Is-settings tal-krediti ġew aġġornati.\nIċċekkja l-krediti meħtieġa u erġa’ ippubblika.",
+  "Course Duration is not set.": "It-tul tal-kors mhuwiex issettjat.",
   "Once you start the course, you cannot cancel it.": "Ladarba tibda l-kors, ma tistax tikkanċellah.",
   "You can retake the course for {N} months from the start date.": "Tista’ terġa’ tagħmel il-kors għal {N} xhur mid-data tal-bidu.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Iċ-ċertifikat tiegħek se jkun validu għal {N} xhur mid-data tat-tlestija tal-kors.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Is-sessjoni tiegħek skadiet, għalhekk dan ir-riżultat ma jistax jintbagħat minn din is-sessjoni. Jekk tagħlaq dan l-iskrin, ir-riżultat jitħassar.",
   "popup.course_draft.base_changed": "Dan il-kors ġie aġġornat wara l-aħħar bidliet tiegħek.\nIl-bidliet tiegħek se jitwarrbu u tinfetaħ il-verżjoni attwali.\nTrid tkompli?",
   "popup.course_draft.base_changed_caption": "Jekk tikkanċella, il-bidliet tiegħek jinżammu u l-kors jinfetaħ għall-wiri biss.",
-  "course.draft.preview_unavailable": "Issejvjat. Il-previżjoni għadha mhix disponibbli fuq dan l-apparat."
+  "course.draft.preview_unavailable": "Issejvjat. Il-previżjoni għadha mhix disponibbli fuq dan l-apparat.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Din il-valutazzjoni tintuża għaċ-ċertifikazzjoni.\nJekk tħassarha, ma jinħarġux aktar ċertifikati għall-kors sakemm tagħżel valutazzjoni oħra.\nTixtieq tkompli?",
+  "A title is required.": "It-titlu huwa meħtieġ.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Ma tistax tidħol għax ma ġie assenjatlek l-ebda kors.\nJekk jogħġbok ikkuntattja lill-amministratur tiegħek għall-għajnuna.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Ma tistax tidħol għax skada l-aċċess tiegħek għall-kors.\nJekk jogħġbok ikkuntattja lill-amministratur tiegħek għall-għajnuna.",
+  "Your session has expired.\nPlease log in again to continue.": "Is-sessjoni tiegħek skadiet.\nErġa’ idħol biex tkompli.",
+  "Are you sure you want to log out?": "Żgur li trid toħroġ mill-kont?"
 }

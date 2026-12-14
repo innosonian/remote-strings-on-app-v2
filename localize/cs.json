@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Tento kurz zatím nelze zveřejnit.",
   "The certificate assessment is missing from this course.": "V tomto kurzu chybí hodnocení pro certifikát.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Nastavení kreditů je neúplné. Zadejte délku kurzu i kredity za měsíc.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Nastavení kreditů bylo aktualizováno.\nZkontrolujte požadované kredity a zveřejněte kurz znovu.",
+  "Course Duration is not set.": "Délka kurzu není nastavena.",
   "Once you start the course, you cannot cancel it.": "Po zahájení kurzu jej již nelze zrušit.",
   "You can retake the course for {N} months from the start date.": "Kurz můžete opakovat po dobu {N} měsíců od data zahájení.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Váš certifikát bude platný {N} měsíců od data dokončení kurzu.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Platnost relace vypršela, proto tento výsledek nelze z této relace odeslat. Pokud tuto obrazovku zavřete, výsledek bude smazán.",
   "popup.course_draft.base_changed": "Tento kurz byl po vašich posledních změnách aktualizován.\nVaše změny budou zahozeny a otevře se aktuální verze.\nChcete pokračovat?",
   "popup.course_draft.base_changed_caption": "Pokud akci zrušíte, vaše změny zůstanou zachovány a kurz se otevře jen pro čtení.",
-  "course.draft.preview_unavailable": "Uloženo. Náhled zatím není na tomto zařízení k dispozici."
+  "course.draft.preview_unavailable": "Uloženo. Náhled zatím není na tomto zařízení k dispozici.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Toto hodnocení slouží k certifikaci.\nPokud ho odstraníte, nebudou se za kurz vydávat certifikáty, dokud nevyberete jiné hodnocení.\nChcete pokračovat?",
+  "A title is required.": "Název je povinný.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Nemůžete se přihlásit, protože vám nebyly přiřazeny žádné kurzy.\nPožádejte o pomoc svého správce.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Nemůžete se přihlásit, protože vám vypršel přístup ke kurzu.\nPožádejte o pomoc svého správce.",
+  "Your session has expired.\nPlease log in again to continue.": "Platnost vaší relace vypršela.\nChcete-li pokračovat, přihlaste se znovu.",
+  "Are you sure you want to log out?": "Opravdu se chcete odhlásit?"
 }

@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Ovaj tečaj još se ne može objaviti.",
   "The certificate assessment is missing from this course.": "U ovom tečaju nedostaje procjena za potvrdu.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Postavke kredita nisu potpune. Postavite trajanje tečaja i kredite po mjesecu.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Postavke kredita su ažurirane.\nProvjerite potrebne kredite i objavite ponovno.",
+  "Course Duration is not set.": "Trajanje tečaja nije postavljeno.",
   "Once you start the course, you cannot cancel it.": "Nakon što započnete tečaj, ne možete ga otkazati.",
   "You can retake the course for {N} months from the start date.": "Tečaj možete ponovno pohađati tijekom {N} mjeseci od datuma početka.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Vaša potvrda vrijedit će {N} mjeseci od datuma završetka tečaja.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Vaša je sesija istekla pa se ovaj rezultat ne može poslati iz ove sesije. Ako zatvorite ovaj zaslon, rezultat će se izbrisati.",
   "popup.course_draft.base_changed": "Ovaj tečaj ažuriran je nakon vaših posljednjih promjena.\nVaše promjene bit će odbačene i otvorit će se trenutačna verzija.\nŽelite li nastaviti?",
   "popup.course_draft.base_changed_caption": "Ako odustanete, vaše promjene ostaju sačuvane, a tečaj se otvara samo za pregled.",
-  "course.draft.preview_unavailable": "Spremljeno. Pregled još nije dostupan na ovom uređaju."
+  "course.draft.preview_unavailable": "Spremljeno. Pregled još nije dostupan na ovom uređaju.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Ova se procjena koristi za certificiranje.\nAko je izbrišete, za tečaj se više neće izdavati potvrde dok ne odaberete drugu procjenu.\nŽelite li nastaviti?",
+  "A title is required.": "Naslov je obavezan.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Ne možete se prijaviti jer vam nije dodijeljen nijedan tečaj.\nZa pomoć se obratite svom voditelju.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Ne možete se prijaviti jer vam je istekao pristup tečaju.\nZa pomoć se obratite svom voditelju.",
+  "Your session has expired.\nPlease log in again to continue.": "Vaša je sesija istekla.\nPonovno se prijavite za nastavak.",
+  "Are you sure you want to log out?": "Želite li se doista odjaviti?"
 }

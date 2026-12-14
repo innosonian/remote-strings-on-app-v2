@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Dette kursus kan ikke udgives endnu.",
   "The certificate assessment is missing from this course.": "Certifikatbedømmelsen mangler i dette kursus.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Kreditindstillingerne er ufuldstændige. Angiv både kursusvarighed og kreditter pr. måned.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Kreditindstillingerne er blevet opdateret.\nKontrollér de nødvendige kreditter, og udgiv igen.",
+  "Course Duration is not set.": "Kursusvarigheden er ikke angivet.",
   "Once you start the course, you cannot cancel it.": "Når du har startet kurset, kan du ikke annullere det.",
   "You can retake the course for {N} months from the start date.": "Du kan tage kurset igen i {N} måneder fra startdatoen.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Dit certifikat vil være gyldigt i {N} måneder fra datoen, hvor du gennemfører kurset.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Din session er udløbet, så dette resultat kan ikke sendes fra denne session. Hvis du lukker denne skærm, slettes resultatet.",
   "popup.course_draft.base_changed": "Dette kursus er blevet opdateret efter dine seneste ændringer.\nDine ændringer kasseres, og den aktuelle version åbnes.\nVil du fortsætte?",
   "popup.course_draft.base_changed_caption": "Hvis du annullerer, bevares dine ændringer, og kurset åbnes skrivebeskyttet.",
-  "course.draft.preview_unavailable": "Gemt. Forhåndsvisning er endnu ikke tilgængelig på denne enhed."
+  "course.draft.preview_unavailable": "Gemt. Forhåndsvisning er endnu ikke tilgængelig på denne enhed.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Denne bedømmelse bruges til certificering.\nHvis du sletter den, udstedes der ikke længere certifikater for kurset, før du vælger en anden bedømmelse.\nVil du fortsætte?",
+  "A title is required.": "En titel er påkrævet.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Du kan ikke logge ind, fordi du ikke har fået tildelt nogen kurser.\nKontakt din administrator for hjælp.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Du kan ikke logge ind, fordi din adgang til kurset er udløbet.\nKontakt din administrator for hjælp.",
+  "Your session has expired.\nPlease log in again to continue.": "Din session er udløbet.\nLog ind igen for at fortsætte.",
+  "Are you sure you want to log out?": "Er du sikker på, at du vil logge ud?"
 }

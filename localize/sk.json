@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Tento kurz zatiaľ nie je možné zverejniť.",
   "The certificate assessment is missing from this course.": "V tomto kurze chýba hodnotenie pre certifikát.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Nastavenia kreditov sú neúplné. Nastavte trvanie kurzu aj kredity za mesiac.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Nastavenia kreditov boli aktualizované.\nSkontrolujte požadované kredity a zverejnite kurz znova.",
+  "Course Duration is not set.": "Trvanie kurzu nie je nastavené.",
   "Once you start the course, you cannot cancel it.": "Po začatí kurzu ho už nemôžete zrušiť.",
   "You can retake the course for {N} months from the start date.": "Kurz môžete opakovať počas {N} mesiacov od dátumu začatia.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Váš certifikát bude platný {N} mesiacov od dátumu dokončenia kurzu.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Platnosť relácie vypršala, preto tento výsledok nemožno z tejto relácie odoslať. Ak túto obrazovku zatvoríte, výsledok sa odstráni.",
   "popup.course_draft.base_changed": "Tento kurz bol po vašich posledných zmenách aktualizovaný.\nVaše zmeny sa zahodia a otvorí sa aktuálna verzia.\nChcete pokračovať?",
   "popup.course_draft.base_changed_caption": "Ak akciu zrušíte, vaše zmeny zostanú zachované a kurz sa otvorí len na čítanie.",
-  "course.draft.preview_unavailable": "Uložené. Náhľad zatiaľ nie je na tomto zariadení k dispozícii."
+  "course.draft.preview_unavailable": "Uložené. Náhľad zatiaľ nie je na tomto zariadení k dispozícii.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Toto hodnotenie sa používa na certifikáciu.\nAk ho odstránite, za kurz sa prestanú vydávať certifikáty, kým nevyberiete iné hodnotenie.\nChcete pokračovať?",
+  "A title is required.": "Názov je povinný.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Nemôžete sa prihlásiť, pretože vám nebol priradený žiadny kurz.\nPožiadajte o pomoc svojho správcu.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Nemôžete sa prihlásiť, pretože vám vypršal prístup ku kurzu.\nPožiadajte o pomoc svojho správcu.",
+  "Your session has expired.\nPlease log in again to continue.": "Platnosť vašej relácie uplynula.\nAk chcete pokračovať, znova sa prihláste.",
+  "Are you sure you want to log out?": "Naozaj sa chcete odhlásiť?"
 }

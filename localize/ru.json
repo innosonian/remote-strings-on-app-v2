@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Этот курс пока нельзя опубликовать.",
   "The certificate assessment is missing from this course.": "В этом курсе отсутствует оценка для сертификата.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Настройки кредитов неполные. Укажите и длительность курса, и кредиты в месяц.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Настройки кредитов обновлены.\nПроверьте требуемые кредиты и опубликуйте снова.",
+  "Course Duration is not set.": "Длительность курса не задана.",
   "Once you start the course, you cannot cancel it.": "После начала курса отменить его нельзя.",
   "You can retake the course for {N} months from the start date.": "Вы можете проходить курс повторно в течение {N} мес. с даты начала.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Ваш сертификат будет действителен в течение {N} мес. с даты завершения курса.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Срок действия сеанса истёк, поэтому этот результат нельзя отправить в этом сеансе. Если закрыть этот экран, результат будет удалён.",
   "popup.course_draft.base_changed": "Этот курс был обновлен после ваших последних изменений.\nВаши изменения будут удалены, и откроется текущая версия.\nПродолжить?",
   "popup.course_draft.base_changed_caption": "Если отменить, ваши изменения сохранятся, а курс откроется только для просмотра.",
-  "course.draft.preview_unavailable": "Сохранено. Предварительный просмотр на этом устройстве пока недоступен."
+  "course.draft.preview_unavailable": "Сохранено. Предварительный просмотр на этом устройстве пока недоступен.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Эта оценка используется для сертификации.\nЕсли вы удалите её, сертификаты за прохождение курса не будут выдаваться, пока вы не выберете другую оценку.\nХотите продолжить?",
+  "A title is required.": "Укажите название.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Вы не можете войти в систему, так как вам не назначено ни одного курса.\nПожалуйста, обратитесь к менеджеру за помощью.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Вы не можете войти в систему, так как срок вашего доступа к курсу истёк.\nПожалуйста, обратитесь к менеджеру за помощью.",
+  "Your session has expired.\nPlease log in again to continue.": "Срок действия сеанса истёк.\nВойдите в систему ещё раз, чтобы продолжить.",
+  "Are you sure you want to log out?": "Вы уверены, что хотите выйти?"
 }

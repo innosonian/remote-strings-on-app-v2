@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "இந்தப் பாடநெறியை இன்னும் வெளியிட முடியாது.",
   "The certificate assessment is missing from this course.": "இந்தப் பாடநெறியில் சான்றிதழ் மதிப்பீடு இல்லை.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "கிரெடிட் அமைப்புகள் முழுமையடையவில்லை. பாடநெறிக் காலம் மற்றும் மாதத்திற்கான கிரெடிட்கள் இரண்டையும் அமைக்கவும்.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "கிரெடிட் அமைப்புகள் புதுப்பிக்கப்பட்டன.\nதேவையான கிரெடிட்டைச் சரிபார்த்து மீண்டும் வெளியிடவும்.",
+  "Course Duration is not set.": "பாடநெறிக் காலம் அமைக்கப்படவில்லை.",
   "Once you start the course, you cannot cancel it.": "பாடநெறியைத் தொடங்கிய பிறகு அதை ரத்து செய்ய முடியாது.",
   "You can retake the course for {N} months from the start date.": "தொடங்கிய தேதியிலிருந்து {N} மாதங்களுக்கு பாடநெறியை மீண்டும் பயிலலாம்.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "பாடநெறியை முடித்த தேதியிலிருந்து {N} மாதங்களுக்கு உங்கள் சான்றிதழ் செல்லுபடியாகும்.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "உங்கள் அமர்வு காலாவதியாகிவிட்டதால், இந்த அமர்விலிருந்து இந்த முடிவை அனுப்ப முடியாது. இந்தத் திரையை மூடினால், முடிவு நீக்கப்படும்.",
   "popup.course_draft.base_changed": "உங்கள் கடைசி மாற்றங்களுக்குப் பிறகு இந்தப் பாடநெறி புதுப்பிக்கப்பட்டது.\nஉங்கள் மாற்றங்கள் நிராகரிக்கப்பட்டு தற்போதைய பதிப்பு திறக்கும்.\nதொடர விரும்புகிறீர்களா?",
   "popup.course_draft.base_changed_caption": "ரத்துசெய்தால், உங்கள் மாற்றங்கள் வைத்திருக்கப்படும், பாடநெறி பார்ப்பதற்கு மட்டும் திறக்கும்.",
-  "course.draft.preview_unavailable": "சேமிக்கப்பட்டது. இந்தச் சாதனத்தில் முன்னோட்டம் இன்னும் கிடைக்கவில்லை."
+  "course.draft.preview_unavailable": "சேமிக்கப்பட்டது. இந்தச் சாதனத்தில் முன்னோட்டம் இன்னும் கிடைக்கவில்லை.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "இந்த மதிப்பீடு சான்றிதழ் வழங்கப் பயன்படுகிறது.\nஇதை நீக்கினால், வேறொரு மதிப்பீட்டைத் தேர்ந்தெடுக்கும் வரை இந்தப் பாடநெறிக்குச் சான்றிதழ்கள் வழங்கப்படாது.\nதொடர விரும்புகிறீர்களா?",
+  "A title is required.": "தலைப்பு அவசியம்.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "உங்களுக்கு எந்தப் பாடநெறியும் ஒதுக்கப்படாததால் உள்நுழைய முடியாது.\nஉதவிக்கு உங்கள் மேலாளரைத் தொடர்புகொள்ளவும்.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "பாடநெறிக்கான உங்கள் அணுகல் காலாவதியாகிவிட்டதால் உள்நுழைய முடியாது.\nஉதவிக்கு உங்கள் மேலாளரைத் தொடர்புகொள்ளவும்.",
+  "Your session has expired.\nPlease log in again to continue.": "உங்கள் அமர்வு காலாவதியாகிவிட்டது.\nதொடர மீண்டும் உள்நுழையவும்.",
+  "Are you sure you want to log out?": "நிச்சயமாக வெளியேற விரும்புகிறீர்களா?"
 }

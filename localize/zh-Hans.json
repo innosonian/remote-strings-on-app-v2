@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "此课程尚无法发布。",
   "The certificate assessment is missing from this course.": "此课程缺少证书评估。",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "学分设置不完整。请同时设置课程时长和每月学分。",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "学分设置已更新。\n请确认所需学分后重新发布。",
+  "Course Duration is not set.": "课程时长尚未设置。",
   "Once you start the course, you cannot cancel it.": "课程开始后，您将无法取消。",
   "You can retake the course for {N} months from the start date.": "从开始日期起，您可以在{N}个月内重新参加课程。",
   "Your certificate will be vaild for {N} months from the courese completion date.": "证书自课程完成日期起{N}个月内有效。",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "会话已过期，无法通过当前会话发送此结果。关闭此界面后，结果将被删除。",
   "popup.course_draft.base_changed": "此课程在你上次修改后已更新。\n你的修改将被丢弃，并打开当前版本。\n确定要继续吗？",
   "popup.course_draft.base_changed_caption": "如果取消，你的修改将保留，课程将以只读方式打开。",
-  "course.draft.preview_unavailable": "已保存。此设备上暂时无法预览。"
+  "course.draft.preview_unavailable": "已保存。此设备上暂时无法预览。",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "此评估用于认证。\n如果删除此评估，课程将不再颁发证书，直到您选择其他评估。\n是否继续？",
+  "A title is required.": "请填写标题。",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "您尚未获分配任何课程，无法登录。\n请联系管理员。",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "您的课程访问权限已到期，无法登录。\n请联系管理员。",
+  "Your session has expired.\nPlease log in again to continue.": "您的会话已过期。\n请重新登录以继续。",
+  "Are you sure you want to log out?": "确定要退出登录吗？"
 }

@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Hindi pa ma-publish ang kursong ito.",
   "The certificate assessment is missing from this course.": "Nawawala ang pagtatasa para sa sertipiko sa kursong ito.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Hindi kumpleto ang mga setting ng kredito. Itakda ang parehong tagal ng kurso at kredito bawat buwan.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Na-update na ang mga setting ng kredito.\nPakitingnan ang Kinakailangang Kredito at i-publish muli.",
+  "Course Duration is not set.": "Hindi nakatakda ang Tagal ng Kurso.",
   "Once you start the course, you cannot cancel it.": "Kapag nasimulan mo na ang kurso, hindi mo na ito maaaring kanselahin.",
   "You can retake the course for {N} months from the start date.": "Maaari mong ulitin ang kurso sa loob ng {N} buwan mula sa petsa ng pagsisimula.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Magiging balido ang iyong sertipiko sa loob ng {N} buwan mula sa petsa ng pagkumpleto ng kurso.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Nag-expire na ang iyong session, kaya hindi maipapadala ang resultang ito mula sa session na ito. Kapag isinara mo ang screen na ito, mabubura ang resulta.",
   "popup.course_draft.base_changed": "Na-update ang kursong ito pagkatapos ng huli mong mga pagbabago.\nItatapon ang iyong mga pagbabago at bubuksan ang kasalukuyang bersyon.\nGusto mo bang magpatuloy?",
   "popup.course_draft.base_changed_caption": "Kung kakanselahin mo, mananatili ang iyong mga pagbabago at bubuksan ang kurso para sa pagtingin lang.",
-  "course.draft.preview_unavailable": "Na-save. Hindi pa available ang preview sa device na ito."
+  "course.draft.preview_unavailable": "Na-save. Hindi pa available ang preview sa device na ito.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Ginagamit ang pagtatasa na ito para sa sertipikasyon.\nKung tatanggalin mo ito, hindi na magbibigay ng mga sertipiko ang kurso hanggang sa pumili ka ng ibang pagtatasa.\nGusto mo bang magpatuloy?",
+  "A title is required.": "Kailangan ng pamagat.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Hindi ka makapag-log in dahil walang kursong nakatalaga sa iyo.\nMangyaring makipag-ugnayan sa iyong manager para sa tulong.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Hindi ka makapag-log in dahil nag-expire na ang access mo sa kurso.\nMangyaring makipag-ugnayan sa iyong manager para sa tulong.",
+  "Your session has expired.\nPlease log in again to continue.": "Nag-expire na ang iyong session.\nMag-log in muli para magpatuloy.",
+  "Are you sure you want to log out?": "Sigurado ka bang gusto mong mag-log out?"
 }

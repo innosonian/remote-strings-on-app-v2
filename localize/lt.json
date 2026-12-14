@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Šio kurso dar negalima paskelbti.",
   "The certificate assessment is missing from this course.": "Šiame kurse trūksta sertifikato vertinimo.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Kreditų nustatymai neužbaigti. Nustatykite ir kurso trukmę, ir kreditus per mėnesį.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Kreditų nustatymai atnaujinti.\nPatikrinkite reikalingus kreditus ir paskelbkite dar kartą.",
+  "Course Duration is not set.": "Kurso trukmė nenustatyta.",
   "Once you start the course, you cannot cancel it.": "Pradėję kursą, jo atšaukti nebegalėsite.",
   "You can retake the course for {N} months from the start date.": "Kursą galite kartoti {N} mėnesių nuo pradžios datos.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Jūsų sertifikatas galios {N} mėnesių nuo kurso baigimo datos.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Jūsų seansas baigėsi, todėl šio rezultato negalima išsiųsti iš šio seanso. Uždarius šį ekraną, rezultatas bus ištrintas.",
   "popup.course_draft.base_changed": "Šis kursas buvo atnaujintas po paskutinių jūsų pakeitimų.\nJūsų pakeitimai bus atmesti ir atsidarys dabartinė versija.\nTęsti?",
   "popup.course_draft.base_changed_caption": "Jei atšauksite, jūsų pakeitimai išliks, o kursas atsidarys tik peržiūrai.",
-  "course.draft.preview_unavailable": "Išsaugota. Peržiūra šiame įrenginyje dar nepasiekiama."
+  "course.draft.preview_unavailable": "Išsaugota. Peržiūra šiame įrenginyje dar nepasiekiama.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Šis vertinimas naudojamas sertifikatams išduoti.\nJei jį ištrinsite, už šį kursą sertifikatai nebebus išduodami, kol nepasirinksite kito vertinimo.\nAr norite tęsti?",
+  "A title is required.": "Pavadinimas privalomas.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Negalite prisijungti, nes jums nepriskirta jokių kursų.\nPagalbos kreipkitės į savo vadovą.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Negalite prisijungti, nes baigėsi jūsų prieigos prie kurso galiojimo laikas.\nPagalbos kreipkitės į savo vadovą.",
+  "Your session has expired.\nPlease log in again to continue.": "Jūsų seansas baigėsi.\nNorėdami tęsti, prisijunkite iš naujo.",
+  "Are you sure you want to log out?": "Ar tikrai norite atsijungti?"
 }

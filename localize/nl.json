@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Deze cursus kan nog niet worden gepubliceerd.",
   "The certificate assessment is missing from this course.": "De certificaatbeoordeling ontbreekt in deze cursus.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "De creditinstellingen zijn onvolledig. Stel zowel de cursusduur als de credits per maand in.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "De creditinstellingen zijn bijgewerkt.\nControleer de vereiste credits en publiceer opnieuw.",
+  "Course Duration is not set.": "De cursusduur is niet ingesteld.",
   "Once you start the course, you cannot cancel it.": "Zodra je de cursus hebt gestart, kun je deze niet meer annuleren.",
   "You can retake the course for {N} months from the start date.": "Je kunt de cursus gedurende {N} maanden vanaf de startdatum opnieuw volgen.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Je certificaat is {N} maanden geldig vanaf de datum waarop je de cursus voltooit.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Je sessie is verlopen, dus dit resultaat kan niet vanuit deze sessie worden verzonden. Als je dit scherm sluit, wordt het resultaat verwijderd.",
   "popup.course_draft.base_changed": "Deze cursus is bijgewerkt na je laatste wijzigingen.\nJe wijzigingen worden verwijderd en de huidige versie wordt geopend.\nWil je doorgaan?",
   "popup.course_draft.base_changed_caption": "Als je annuleert, blijven je wijzigingen bewaard en wordt de cursus alleen-lezen geopend.",
-  "course.draft.preview_unavailable": "Opgeslagen. Voorbeeld is nog niet beschikbaar op dit apparaat."
+  "course.draft.preview_unavailable": "Opgeslagen. Voorbeeld is nog niet beschikbaar op dit apparaat.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Deze beoordeling wordt gebruikt voor certificering.\nAls u deze verwijdert, worden er voor deze cursus geen certificaten meer uitgegeven totdat u een andere beoordeling selecteert.\nWilt u doorgaan?",
+  "A title is required.": "Een titel is verplicht.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Je kunt niet inloggen omdat er geen cursussen aan je zijn toegewezen.\nNeem voor hulp contact op met je beheerder.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Je kunt niet inloggen omdat je toegang tot de cursus is verlopen.\nNeem voor hulp contact op met je beheerder.",
+  "Your session has expired.\nPlease log in again to continue.": "Je sessie is verlopen.\nLog opnieuw in om door te gaan.",
+  "Are you sure you want to log out?": "Weet je zeker dat je wilt uitloggen?"
 }

@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Šo kursu vēl nevar publicēt.",
   "The certificate assessment is missing from this course.": "Šajā kursā trūkst sertifikāta novērtējuma.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Kredītu iestatījumi nav pilnīgi. Iestatiet gan kursa ilgumu, gan kredītus mēnesī.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Kredītu iestatījumi ir atjaunināti.\nPārbaudiet nepieciešamos kredītus un publicējiet vēlreiz.",
+  "Course Duration is not set.": "Kursa ilgums nav iestatīts.",
   "Once you start the course, you cannot cancel it.": "Pēc kursa sākšanas to vairs nevar atcelt.",
   "You can retake the course for {N} months from the start date.": "Jūs varat atkārtoti apgūt kursu {N} mēnešus no sākuma datuma.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Jūsu sertifikāts būs derīgs {N} mēnešus no kursa pabeigšanas datuma.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Jūsu sesijas derīguma termiņš ir beidzies, tāpēc šo rezultātu nevar nosūtīt no šīs sesijas. Ja aizvērsiet šo ekrānu, rezultāts tiks izdzēsts.",
   "popup.course_draft.base_changed": "Šis kurss tika atjaunināts pēc jūsu pēdējām izmaiņām.\nJūsu izmaiņas tiks atmestas, un tiks atvērta pašreizējā versija.\nVai turpināt?",
   "popup.course_draft.base_changed_caption": "Ja atcelsiet, jūsu izmaiņas tiks saglabātas un kurss tiks atvērts tikai skatīšanai.",
-  "course.draft.preview_unavailable": "Saglabāts. Priekšskatījums šajā ierīcē vēl nav pieejams."
+  "course.draft.preview_unavailable": "Saglabāts. Priekšskatījums šajā ierīcē vēl nav pieejams.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Šo novērtējumu izmanto sertifikācijai.\nJa to izdzēsīsiet, par kursu vairs netiks izsniegti sertifikāti, līdz izvēlēsieties citu novērtējumu.\nVai vēlaties turpināt?",
+  "A title is required.": "Nosaukums ir obligāts.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Nevarat pierakstīties, jo jums nav piešķirts neviens kurss.\nLai saņemtu palīdzību, sazinieties ar vadītāju.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Nevarat pierakstīties, jo ir beidzies jūsu piekļuves termiņš kursam.\nLai saņemtu palīdzību, sazinieties ar vadītāju.",
+  "Your session has expired.\nPlease log in again to continue.": "Jūsu sesija ir beigusies.\nLai turpinātu, pierakstieties vēlreiz.",
+  "Are you sure you want to log out?": "Vai tiešām vēlaties izrakstīties?"
 }

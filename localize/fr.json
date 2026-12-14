@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Ce cours ne peut pas encore être publié.",
   "The certificate assessment is missing from this course.": "L’évaluation utilisée pour le certificat est absente de ce cours.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Les paramètres de crédits sont incomplets. Définissez la durée du cours et les crédits par mois.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Les paramètres de crédits ont été mis à jour.\nVérifiez les crédits requis, puis publiez à nouveau.",
+  "Course Duration is not set.": "La durée du cours n’est pas définie.",
   "Once you start the course, you cannot cancel it.": "Une fois le cours commencé, vous ne pouvez plus l’annuler.",
   "You can retake the course for {N} months from the start date.": "Vous pouvez suivre à nouveau le cours pendant {N} mois à compter de la date de début.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Votre certificat sera valable pendant {N} mois à compter de la date de fin du cours.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Votre session a expiré : ce résultat ne peut pas être envoyé depuis cette session. Si vous fermez cet écran, le résultat sera supprimé.",
   "popup.course_draft.base_changed": "Ce cours a été mis à jour après vos dernières modifications.\nVos modifications seront supprimées et la version actuelle s’ouvrira.\nVoulez-vous continuer ?",
   "popup.course_draft.base_changed_caption": "Si vous annulez, vos modifications sont conservées et le cours s’ouvre en lecture seule.",
-  "course.draft.preview_unavailable": "Enregistré. L’aperçu n’est pas encore disponible sur cet appareil."
+  "course.draft.preview_unavailable": "Enregistré. L’aperçu n’est pas encore disponible sur cet appareil.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Cette évaluation sert à la certification.\nSi vous la supprimez, aucun certificat ne sera délivré pour ce cours tant que vous n’aurez pas sélectionné une autre évaluation.\nVoulez-vous continuer ?",
+  "A title is required.": "Un titre est obligatoire.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Vous ne pouvez pas vous connecter car aucun cours ne vous a été attribué.\nVeuillez contacter votre responsable pour obtenir de l’aide.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Vous ne pouvez pas vous connecter car votre accès au cours a expiré.\nVeuillez contacter votre responsable pour obtenir de l’aide.",
+  "Your session has expired.\nPlease log in again to continue.": "Votre session a expiré.\nVeuillez vous reconnecter pour continuer.",
+  "Are you sure you want to log out?": "Êtes-vous sûr de vouloir vous déconnecter ?"
 }

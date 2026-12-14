@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Този курс все още не може да бъде публикуван.",
   "The certificate assessment is missing from this course.": "В този курс липсва оценяването за сертификат.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Настройките за кредити са непълни. Задайте и продължителността на курса, и кредитите на месец.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Настройките за кредити са актуализирани.\nПроверете необходимите кредити и публикувайте отново.",
+  "Course Duration is not set.": "Продължителността на курса не е зададена.",
   "Once you start the course, you cannot cancel it.": "След като започнете курса, не можете да го отмените.",
   "You can retake the course for {N} months from the start date.": "Можете да преминете курса отново в рамките на {N} месеца от началната дата.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Вашият сертификат ще бъде валиден {N} месеца от датата на завършване на курса.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Сесията ви е изтекла, затова този резултат не може да бъде изпратен от тази сесия. Ако затворите този екран, резултатът ще бъде изтрит.",
   "popup.course_draft.base_changed": "Този курс е актуализиран след последните ви промени.\nПромените ви ще бъдат отхвърлени и ще се отвори текущата версия.\nИскате ли да продължите?",
   "popup.course_draft.base_changed_caption": "Ако откажете, промените ви се запазват и курсът се отваря само за преглед.",
-  "course.draft.preview_unavailable": "Запазено. Визуализацията все още не е налична на това устройство."
+  "course.draft.preview_unavailable": "Запазено. Визуализацията все още не е налична на това устройство.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Това оценяване се използва за сертифициране.\nАко го изтриете, за курса няма да се издават сертификати, докато не изберете друго оценяване.\nИскате ли да продължите?",
+  "A title is required.": "Заглавието е задължително.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Не можете да влезете, защото нямате назначени курсове.\nСвържете се с отговорното лице за съдействие.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Не можете да влезете, защото достъпът ви до курса е изтекъл.\nСвържете се с отговорното лице за съдействие.",
+  "Your session has expired.\nPlease log in again to continue.": "Сесията ви изтече.\nВлезте отново, за да продължите.",
+  "Are you sure you want to log out?": "Сигурни ли сте, че искате да излезете?"
 }

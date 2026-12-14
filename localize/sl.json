@@ -1165,6 +1165,8 @@
   "This course can’t be published yet.": "Tega tečaja še ni mogoče objaviti.",
   "The certificate assessment is missing from this course.": "V tem tečaju manjka preverjanje za potrdilo.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Nastavitve kreditov so nepopolne. Nastavite trajanje tečaja in kredite na mesec.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Nastavitve kreditov so posodobljene.\nPreverite potrebne kredite in znova objavite.",
+  "Course Duration is not set.": "Trajanje tečaja ni nastavljeno.",
   "Once you start the course, you cannot cancel it.": "Ko začnete tečaj, ga ne morete več preklicati.",
   "You can retake the course for {N} months from the start date.": "Tečaj lahko ponovno opravljate {N} mesecev od datuma začetka.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Vaše potrdilo bo veljavno {N} mesecev od datuma zaključka tečaja.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Vaša seja je potekla, zato tega rezultata ni mogoče poslati iz te seje. Če zaprete ta zaslon, bo rezultat izbrisan.",
   "popup.course_draft.base_changed": "Ta tečaj je bil po vaših zadnjih spremembah posodobljen.\nVaše spremembe bodo zavržene in odprla se bo trenutna različica.\nŽelite nadaljevati?",
   "popup.course_draft.base_changed_caption": "Če prekličete, se vaše spremembe ohranijo, tečaj pa se odpre samo za ogled.",
-  "course.draft.preview_unavailable": "Shranjeno. Predogled v tej napravi še ni na voljo."
+  "course.draft.preview_unavailable": "Shranjeno. Predogled v tej napravi še ni na voljo.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "To preverjanje se uporablja za izdajo potrdil.\nČe ga izbrišete, se za tečaj ne bodo več izdajala potrdila, dokler ne izberete drugega preverjanja.\nAli želite nadaljevati?",
+  "A title is required.": "Naslov je obvezen.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Ne morete se prijaviti, ker vam ni dodeljen noben tečaj.\nZa pomoč se obrnite na skrbnika.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Ne morete se prijaviti, ker vam je potekel dostop do tečaja.\nZa pomoč se obrnite na skrbnika.",
+  "Your session has expired.\nPlease log in again to continue.": "Vaša seja je potekla.\nZa nadaljevanje se znova prijavite.",
+  "Are you sure you want to log out?": "Ali se res želite odjaviti?"
 }

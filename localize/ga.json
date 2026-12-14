@@ -1186,6 +1186,8 @@
   "This course can’t be published yet.": "Ní féidir an cúrsa seo a fhoilsiú fós.",
   "The certificate assessment is missing from this course.": "Tá measúnú an teastais in easnamh sa chúrsa seo.",
   "Credit settings are incomplete. Set both the course duration and credits per month.": "Tá socruithe an chreidmheasa neamhiomlán. Socraigh fad an chúrsa agus an creidmheas in aghaidh na míosa.",
+  "Credit settings have been updated.\nPlease check the Required Credit and publish again.": "Nuashonraíodh socruithe an chreidmheasa.\nSeiceáil an creidmheas riachtanach agus foilsigh arís.",
+  "Course Duration is not set.": "Níl fad an chúrsa socraithe.",
   "Once you start the course, you cannot cancel it.": "Nuair a thosaíonn tú an cúrsa, ní féidir leat é a chealú.",
   "You can retake the course for {N} months from the start date.": "Is féidir leat an cúrsa a dhéanamh arís ar feadh {N} mí ón dáta tosaithe.",
   "Your certificate will be vaild for {N} months from the courese completion date.": "Beidh do theastas bailí ar feadh {N} mí ó dháta críochnaithe an chúrsa.",
@@ -1239,5 +1241,11 @@
   "training_submit_session_expired": "Tá do sheisiún imithe in éag, mar sin ní féidir an toradh seo a sheoladh ón seisiún seo. Má dhúnann tú an scáileán seo, scriosfar an toradh.",
   "popup.course_draft.base_changed": "Nuashonraíodh an cúrsa seo tar éis do chuid athruithe deireanacha.\nCuirfear do chuid athruithe i leataobh agus osclófar an leagan reatha.\nAn bhfuil fonn ort leanúint ar aghaidh?",
   "popup.course_draft.base_changed_caption": "Má chealaíonn tú, coimeádtar do chuid athruithe agus osclaítear an cúrsa le haghaidh féachana amháin.",
-  "course.draft.preview_unavailable": "Sábháilte. Níl réamhamharc ar fáil ar an ngléas seo fós."
+  "course.draft.preview_unavailable": "Sábháilte. Níl réamhamharc ar fáil ar an ngléas seo fós.",
+  "This assessment is used for certification.\nIf you delete it, the course will no longer issue certificates until you select another assessment.\nDo you want to continue?": "Úsáidtear an measúnú seo le haghaidh deimhniúcháin.\nMá scriosann tú é, ní eiseofar teastais don chúrsa go dtí go roghnóidh tú measúnú eile.\nAr mhaith leat leanúint ar aghaidh?",
+  "A title is required.": "Tá teideal riachtanach.",
+  "You can’t log in because no courses are assigned to you.\nPlease contact your manager for assistance.": "Ní féidir leat logáil isteach mar níl aon chúrsa sannta duit.\nDéan teagmháil le do bhainisteoir chun cabhair a fháil.",
+  "You can’t log in because your course access has expired.\nPlease contact your manager for assistance.": "Ní féidir leat logáil isteach mar tá do rochtain ar an gcúrsa imithe in éag.\nDéan teagmháil le do bhainisteoir chun cabhair a fháil.",
+  "Your session has expired.\nPlease log in again to continue.": "Tá do sheisiún imithe in éag.\nLogáil isteach arís chun leanúint ar aghaidh.",
+  "Are you sure you want to log out?": "An bhfuil tú cinnte gur mian leat logáil amach?"
 }
